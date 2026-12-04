@@ -8,3 +8,4 @@ Laboratory project for Project Management (with Git), 1BCSL307A.
 	cp .env.example .env
 	python3 app.py
 >>>>>>> d2036d793de895fa32d83bec625cb2f1a2655a4c
+priyanka
